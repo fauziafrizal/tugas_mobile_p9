@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "587429279846",
+    "project_id": "focusfedd",
+    "storage_bucket": "focusfedd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:587429279846:android:64ee2e6a699138003395a7",
+        "android_client_info": {
+          "package_name": "com.example.mobile_firebase_p9"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "587429279846-nlpmscrimc7h117o4hp8i15a9ejq7c4q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3OH0iaDsj83CijjcPxcC6WXE202u6cJM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "587429279846-nlpmscrimc7h117o4hp8i15a9ejq7c4q.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:587429279846:android:b70992859fc7832b3395a7",
+        "android_client_info": {
+          "package_name": "com.example.pertemuan9"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "587429279846-nlpmscrimc7h117o4hp8i15a9ejq7c4q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3OH0iaDsj83CijjcPxcC6WXE202u6cJM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "587429279846-nlpmscrimc7h117o4hp8i15a9ejq7c4q.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
